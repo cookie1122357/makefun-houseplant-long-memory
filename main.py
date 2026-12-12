@@ -8,8 +8,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "No rush at all — my soil has been dry since Tuesday, and I've had "
-    "plenty of time to memorize the sound of you watering everything else."
+    "No need to apologize; I keep the dates for both of us — last watered "
+    "Tuesday, soil like toast by Friday, and I remember every time you "
+    "walked past carrying a full glass."
 )
 LIMIT = 200
 
